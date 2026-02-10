@@ -2,7 +2,7 @@ https://www.youtube.com/watch?v=I1V9YWqRIeI
 https://github.com/adrianhajdin/dev-events-nextjs16-crash-course
 JavaScript Mastery
 
-
+---initial push----
 github command
 git init
 git add .
@@ -11,6 +11,18 @@ git branch -M main
 git remote add origin git@github.com:willywen0/dev-events-nextjs-crashcourse.git
 git push -u origin main
 
+---create new branch---
+git checkout -b implement-posthog
+>>git checkout -> to imediately move to this new branch
+>>-b -> to automatic create it(implement-posthog)
+
+
+git status
+
+
+wlsnwen_db_user
+0cFItHmt6VeYYtPJ
+mongodb+srv://wlsnwen_db_user:0cFItHmt6VeYYtPJ@cluster0.fxsij1l.mongodb.net/?appName=Cluster0
 
 31.10 layout
 41.26 loading
