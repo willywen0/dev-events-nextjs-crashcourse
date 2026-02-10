@@ -1,0 +1,17 @@
+https://www.youtube.com/watch?v=I1V9YWqRIeI
+https://github.com/adrianhajdin/dev-events-nextjs16-crash-course
+JavaScript Mastery
+
+
+github command
+git init
+git add .
+git commit -m 'first commit'
+git branch -M main
+git remote add origin git@github.com:willywen0/dev-events-nextjs-crashcourse.git
+git push -u origin main
+
+
+31.10 layout
+41.26 loading
+1.38.00 push to github
